@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día de las Madres 💖</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffd6e8,#fff0f5,#ffeaf4);
+min-height:100vh;
+overflow-x:hidden;
+text-align:center;
+padding:20px;
+}
+
+.imagen-inicio img{
+width:100%;
+max-width:420px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+margin-bottom:25px;
+animation:aparecer 1.5s ease;
+}
+
+@keyframes aparecer{
+from{opacity:0; transform:translateY(-30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+color:#d63384;
+margin-bottom:30px;
+font-size:2.3rem;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:25px;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,0.12);
+transition:0.3s;
+border:3px solid #ffd6e8;
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.03);
+background:#fff8fb;
+}
+
+.section{
+display:none;
+background:white;
+padding:25px;
+border-radius:25px;
+max-width:850px;
+margin:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.12);
+animation:fade 0.5s;
+}
+
+.poema{
+background:#fff5fa;
+padding:18px;
+border-radius:18px;
+margin:20px 0;
+font-style:italic;
+color:#c2185b;
+line-height:1.8;
+}
+
+.texto{
+background:#fff0f7;
+padding:18px;
+border-radius:18px;
+white-space:pre-line;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#d63384;
+color:white;
+cursor:pointer;
+margin-top:20px;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:25px;
+animation:subir 6s linear infinite;
+}
+
+@keyframes subir{
+0%{transform:translateY(0);opacity:0;}
+20%{opacity:1;}
+100%{transform:translateY(-110vh);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="imagen-inicio">
+<img src="familia.jpg">
+</div>
+
+<h1>💖 Feliz Día de las Madres 💖</h1>
+
+<div class="container" id="menu">
+
+<div class="card" onclick="mostrar('mama')"><h2>🌷 Mamá&lt;3</h2></div>
+<div class="card" onclick="mostrar('abuela')"><h2>🌸 Mamarosa</h2></div>
+<div class="card" onclick="mostrar('ale')"><h2>💐 Tía Ale</h2></div>
+<div class="card" onclick="mostrar('cynthia')"><h2>✨ Tía Cynthia</h2></div>
+
+</div>
+
+<!-- MAMÁ -->
+<div class="section" id="mama">
+<h2>🌷 Mamá&lt;3</h2>
+
+<div class="poema">
+Madre querida, luz de mi vida,<br>
+tu amor me guía cada día.<br>
+En tus abrazos hallo calor,<br>
+gracias por tanto, eterno amor.
+</div>
+
+<div class="texto">
+Madre, quiero darte las gracias por todo lo que has echo por mi,
+ten por seguro que lograre todas mis metas y te sentiras orgulloso de mi,
+poco a poco aprendo aun cosas nuevas pero se que podre seguir avanzando y dare todo 
+para poder darte una vida mejor a ti y mis hermanas, quiero que la pases bien en ti dia especail
+porque tú mas que nadie te lo mereces tkm mamá. 
+ntp que yo se que puedo mejorar las cosas que ahora hago mal.
+*tu otro regalo a finde mes jijiji
+*te amo madre y gracias por luchar por mi, por todo lo que me enseñaste y aun me sigues enseñando<3
+</div>
+
+<button onclick="volver()">Volver</button>
+</div>
+
+<!-- ABUELA -->
+<div class="section" id="abuela">
+<h2>🌸 Mamarosa</h2>
+
+<div class="poema">
+Abuelita bella, dulce corazón,<br>
+eres ternura y bendición.<br>
+Tus consejos guardo con amor,<br>
+siempre serás mi inspiración.
+</div>
+
+<div class="texto">
+feliz dia ma, se que aveces suelo responder feo o de mala manera pero ten por seguro 
+que te quiero mucho, espero que la pases bien con mi mamá tias y tios bueno tus hijos, 
+tambien quiero que sonrias y estes contenta y que estes orgullosa de mi por avanzar mis estudios
+y luchar por ser alguien en esta vida, tkm ma diviertete!!<3
+</div>
+
+<button onclick="volver()">Volver</button>
+</div>
+
+<!-- ALE -->
+<div class="section" id="ale">
+<h2>💐 Tia Ale</h2>
+
+<div class="poema">
+Tía querida, sonrisa sincera,<br>
+alegras la vida donde quiera.<br>
+Gracias por tu cariño fiel,<br>
+hoy te deseo todo bien.
+</div>
+
+<div class="texto">
+feliz dia tiaaa!!!, pasala bonito en este dia especial sabes que te quiero 
+y que siempre me alegra que nos visites, me alegra mucho lo que estas logrando con tu carrera
+espero puedas mejorar más y logra todo lo que te propones, me cuidaste de pequeño tmb y es algo 
+que siempre agredecere de que todos me cuidaran tanto, espero que la pasen bonito y espero para 
+el proximo año estar con ustedes<3 tkm!!
+</div>
+
+<button onclick="volver()">Volver</button>
+</div>
+
+<!-- CYNTHIA -->
+<div class="section" id="cynthia">
+<h2>✨ Tia Cynthia</h2>
+
+<div class="poema">
+Tía hermosa de gran bondad,<br>
+brillas con tu sinceridad.<br>
+Que hoy recibas felicidad,<br>
+amor, paz y prosperidad.
+</div>
+
+<div class="texto">
+feliz dia tiaaa!!, espero y te dean tu desayuno de este dia jiji, quiero darte las gracias por
+toda la ayuda que me diste hasta cuando me queda sin dinero por no saber ahorrar, un dia de estos 
+las sacare a todas a comer y disfrutaran ese dia tmbn, bueno espero que coman rico y esten felices
+y gracias por siempre estar con mi mamá y conmigo les tengo mucho aprecio a ti a mi tia ale que son las q mas 
+se preocupan por mi, mis hermanas y mi mamá gracias por todo<3
+</div>
+
+<button onclick="volver()">Volver</button>
+</div>
+
+<script>
+function mostrar(id){
+document.getElementById("menu").style.display="none";
+document.querySelectorAll(".section").forEach(sec=>sec.style.display="none");
+document.getElementById(id).style.display="block";
+}
+
+function volver(){
+document.getElementById("menu").style.display="grid";
+document.querySelectorAll(".section").forEach(sec=>sec.style.display="none");
+}
+
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),6000);
+},500);
+</script>
+
+</body>
+</html>
